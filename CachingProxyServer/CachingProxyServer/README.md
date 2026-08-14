@@ -111,6 +111,3 @@ for each request.
 - Add request/response size limits and better error handling for
   malformed requests
 
-## License
-
-MIT
